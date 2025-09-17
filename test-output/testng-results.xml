@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-04T10:36:25 IST" name="Default suite" finished-at="2025-09-04T10:36:28 IST" duration-ms="2760">
+    <groups>
+    </groups>
+    <test started-at="2025-09-04T10:36:25 IST" name="Default test" finished-at="2025-09-04T10:36:28 IST" duration-ms="2760">
+      <class name="com_Testcases.TC_001_LoginFunctionality">
+        <test-method is-config="true" signature="launching()[pri:0, instance:com_Testcases.TC_001_LoginFunctionality@40a4337a]" started-at="2025-09-04T10:36:15 IST" name="launching" finished-at="2025-09-04T10:36:25 IST" duration-ms="10130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launching -->
+        <test-method signature="loginTest()[pri:0, instance:com_Testcases.TC_001_LoginFunctionality@40a4337a]" started-at="2025-09-04T10:36:25 IST" name="loginTest" finished-at="2025-09-04T10:36:28 IST" duration-ms="2601" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="close()[pri:0, instance:com_Testcases.TC_001_LoginFunctionality@40a4337a]" started-at="2025-09-04T10:36:28 IST" name="close" finished-at="2025-09-04T10:36:28 IST" duration-ms="314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- com_Testcases.TC_001_LoginFunctionality -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
